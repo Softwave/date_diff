@@ -4,6 +4,8 @@ Tiny Motif program.
 
 Calculates time between dates. Public domain.
 
+![Screenshot](/screen1.png)
+
 ## Build 
 
 (For UNIX). Requires Motif. 
